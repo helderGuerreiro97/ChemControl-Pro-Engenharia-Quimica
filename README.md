@@ -196,6 +196,9 @@ O arquivo [`.github/workflows/build-win.yml`](.github/workflows/build-win.yml) c
   Os executáveis `.exe` serão anexados automaticamente à Release criada no GitHub.
 
 ### Ícone personalizado (opcional)
+
+<img src="assets/icon.ico"></a>
+
 Para usar um ícone `.ico` personalizado (`256x256`) no executável do Windows, salve-o em `build/icon.ico` e adicione `icon: build/icon.ico` dentro da seção `win:` do arquivo `electron-builder.yml`.
 
 ---
