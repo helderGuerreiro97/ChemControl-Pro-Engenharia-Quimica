@@ -2,6 +2,9 @@
 
 Plataforma didática e interativa desenvolvida para **Engenharia Química**, reunindo ferramentas de estudo, resolução simbólica/numérica passo a passo e simulação dinâmica de sistemas de controle.
 
+<p align="center">
+<a href= "https://www.linkedin.com/in/helder-guerreiro-aa4a93123/"><img src="assets/Creator.png"></a>
+</p>
 > **Criador:** Helder Guerreiro  
 > **Contato:** [engenhariaquimicahg@gmail.com](mailto:engenhariaquimicahg@gmail.com)
 
