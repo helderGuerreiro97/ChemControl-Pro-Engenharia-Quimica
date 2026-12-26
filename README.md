@@ -5,6 +5,7 @@ Plataforma didática e interativa desenvolvida para **Engenharia Química**, reu
 <p align="center">
 <a href= "https://www.linkedin.com/in/helder-guerreiro-aa4a93123/"><img src="assets/Creator.png"></a>
 </p>
+
 > **Criador:** Helder Guerreiro  
 > **Contato:** [engenhariaquimicahg@gmail.com](mailto:engenhariaquimicahg@gmail.com)
 
