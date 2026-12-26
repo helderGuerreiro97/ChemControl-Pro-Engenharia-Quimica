@@ -1,0 +1,31 @@
+appId: br.com.helderguerreiro.chemcontrolpro
+productName: ChemControl Pro
+copyright: Copyright © 2026 Helder Guerreiro
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+  - "!dist/**/*.map"
+  - "!node_modules/**/*.map"
+  - "!node_modules/**/*.{md,txt,ts}"
+asar: true
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: "${productName}-${version}-${target}-win-x64.${ext}"
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: ChemControl Pro
+portable:
+  artifactName: "${productName}-${version}-portable-win-x64.${ext}"
