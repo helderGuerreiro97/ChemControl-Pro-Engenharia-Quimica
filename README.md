@@ -11,6 +11,8 @@ Plataforma didática e interativa desenvolvida para **Engenharia Química**, reu
 
 ---
 
+> **Download do Executável:** [Baixe o Software Gratuito](https://mega.nz/folder/N1hTSDjZ#swrvd4FQrsk8kzImWy4blw)
+
 ## Visão Geral do Projeto
 
 O **ChemControl Pro** nasceu com o objetivo de tornar o aprendizado de **Controle e Simulação de Processos Químicos** mais visual, prático e acessível para estudantes, professores e profissionais da área.
